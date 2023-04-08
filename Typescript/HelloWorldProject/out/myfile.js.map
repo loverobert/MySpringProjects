@@ -1,1 +1,1 @@
-{"version":3,"file":"myfile.js","sourceRoot":"","sources":["../myfile.ts"],"names":[],"mappings":"AAAA,sCAAsC;AACtC,uBAAuB;AAEvB,SAAS,MAAM,CAAC,CAAQ;IACpB,OAAO,CAAC,GAAG,CAAC,QAAQ,GAAG,CAAC,CAAC,CAAC;AAC9B,CAAC;AAED,MAAM,CAAC,iBAAiB,CAAC,CAAC;AAC1B,OAAO,CAAC,GAAG,CAAC,OAAO,CAAC,CAAC"}
+{"version":3,"file":"myfile.js","sourceRoot":"","sources":["../myfile.ts"],"names":[],"mappings":"AAAA,sCAAsC;AACtC,uBAAuB;AAEvB;;;;;EAKE;AAEF,SAAS,GAAG,CAAC,CAAC,EAAE,CAAC;IACb,OAAO,CAAC,GAAG,CAAC,CAAC;AACb,CAAC;AAEL,OAAO,CAAC,GAAG,CAAC,GAAG,CAAC,CAAC,EAAC,IAAI,CAAC,CAAC,CAAC"}
