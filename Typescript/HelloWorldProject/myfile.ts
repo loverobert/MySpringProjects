@@ -8,8 +8,22 @@ function myname(s:String) {
 //myname("Shaka L. Robert");
 */
 
+/*
 function add(x:number, y:number) {
     return x + y;
 }
 
 console.log(add(5,9));
+*/
+
+function addList(maListe:number[]) : number{
+    var result:number=0;
+    maListe.map((num)=>{
+           result+=num;
+    });
+
+    return result;
+}
+
+var tab = [5,10,20];
+addList(tab);
