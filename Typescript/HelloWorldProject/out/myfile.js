@@ -6,8 +6,20 @@ function myname(s:String) {
 }
 //myname("Shaka L. Robert");
 */
-function add(x, y) {
+/*
+function add(x:number, y:number) {
     return x + y;
 }
-console.log(add(5, true));
+
+console.log(add(5,9));
+*/
+function addList(maListe) {
+    var result = 0;
+    maListe.map(function (num) {
+        result += num;
+    });
+    return result;
+}
+var tab = [5, 10, 20];
+addList(tab);
 //# sourceMappingURL=myfile.js.map
