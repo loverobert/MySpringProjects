@@ -15,7 +15,7 @@ function add(x:number, y:number) {
 
 console.log(add(5,9));
 */
-
+/*
 function addList(maListe:number[]) : number{
     var result:number=0;
     maListe.map((num)=>{
@@ -28,3 +28,4 @@ function addList(maListe:number[]) : number{
 var tab = [5,10,20];
 addList(tab);
 console.log(addList(tab));
+*/
