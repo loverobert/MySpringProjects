@@ -22,4 +22,5 @@ function addList(maListe) {
 }
 var tab = [5, 10, 20];
 addList(tab);
+console.log(addList(tab));
 //# sourceMappingURL=myfile.js.map

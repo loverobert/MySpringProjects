@@ -27,3 +27,4 @@ function addList(maListe:number[]) : number{
 
 var tab = [5,10,20];
 addList(tab);
+console.log(addList(tab));
