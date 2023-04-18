@@ -13,6 +13,7 @@ function add(x:number, y:number) {
 
 console.log(add(5,9));
 */
+
 function addList(maListe) {
     var result = 0;
     maListe.map(function (num) {
