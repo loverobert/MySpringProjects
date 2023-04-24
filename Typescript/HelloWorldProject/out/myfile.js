@@ -1,27 +1,13 @@
 //let message: string = 'Hello World';
 //console.log(message);
-/*
-function myname(s:String) {
-    console.log("Hello " + s);
-}
-//myname("Shaka L. Robert");
-*/
-/*
-function add(x:number, y:number) {
-    return x + y;
-}
-
-console.log(add(5,9));
-*/
-
-function addList(maListe) {
-    var result = 0;
-    maListe.map(function (num) {
-        result += num;
-    });
-    return result;
-}
-var tab = [5, 10, 20];
-addList(tab);
-console.log(addList(tab));
+var named = {
+    name: 'Name goes here'
+};
+var course = {
+    name: 'Components and Directives',
+    lessonCount: 20
+};
+named = course;
+console.log(named.name);
+//course = named;
 //# sourceMappingURL=myfile.js.map
